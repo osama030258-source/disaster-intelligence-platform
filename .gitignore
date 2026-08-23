@@ -1,0 +1,34 @@
+# Environment / secrets
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Database (regenerate via load_data.py / hospital_capacity.py / resource_pool.py)
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated data (regenerate via generate_all.py)
+data/raw/*.csv
+
+# Trained model weights (download separately - see README for Kaggle notebook link)
+models/*.pth
+models/*.onnx
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Node (if any frontend tooling added later)
+node_modules/
